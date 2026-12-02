@@ -94,7 +94,7 @@ python train_dual.py \
 ## Troubleshooting
 - Ensure CUDA and GPU drivers are up to date
 - Check conda environment compatibility
-- Verify dataset format and annotations
+- Verify dataset formats and annotations
 
 ## Acknowledgments
 - YOLOv9 Repository: https://github.com/WongKinYiu/yolov9
